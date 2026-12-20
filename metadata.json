@@ -1,0 +1,6 @@
+{
+  "name": "Elvarg Mobile",
+  "description": "Mobile-first OSRS #317 Edgeville PvP fan server and Android client foundation built from olsnarf/Osrs-317 with all 17 special attacks, real shops/weapon interfaces/dialogues, Wilderness ditch, 600ms tick engine, hardened security, and JAGGRAB inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
